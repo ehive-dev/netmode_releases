@@ -19,7 +19,7 @@ curl -fsSL https://raw.githubusercontent.com/ehive-dev/netmode_releases/main/ins
 Bestimmte Version installieren:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/ehive-dev/netmode_releases/main/install.sh | sudo bash -s -- --tag v0.1.4
+curl -fsSL https://raw.githubusercontent.com/ehive-dev/netmode_releases/main/install.sh | sudo bash -s -- --tag v0.1.6
 ```
 
 ## Service
